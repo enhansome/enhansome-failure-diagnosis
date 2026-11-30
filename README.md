@@ -47,7 +47,7 @@
 
 ## Root Cause Analysis / Fault Localization
 
-* [SIGCOMM'23 - Network-centric distributed tracing with deepflow: Troubleshooting your microservices in zero code](https://dl.acm.org/doi/abs/10.1145/3603269.3604823) [\[Code\]](https://github.com/deepflowio/deepflow) ⭐ 4,331 | 🐛 305 | 🌐 Go | 📅 2026-11-27
+* [SIGCOMM'23 - Network-centric distributed tracing with deepflow: Troubleshooting your microservices in zero code](https://dl.acm.org/doi/abs/10.1145/3603269.3604823) [\[Code\]](https://github.com/deepflowio/deepflow) ⭐ 4,332 | 🐛 305 | 🌐 Go | 📅 2026-11-27
 * [ICLR'25 - OpenRCA: Can Large Language Models Locate the Root Cause of Software Failures?](https://github.com/microsoft/OpenRCA) ⭐ 460 | 🐛 14 | 🌐 Python | 📅 2026-11-04
 * [WWW'25 - RCAEval: A Benchmark for Root Cause Analysis of Microservice Systems with Telemetry Data](https://arxiv.org/abs/2412.17015) [\[Code\]](https://github.com/phamquiluan/rcaeval/) ⭐ 281 | 🐛 3 | 🌐 Python | 📅 2026-11-23
 * [ASE'24 - Root Cause Analysis for Microservice System based on Causal Inference: How Far Are We?](https://conf.researchr.org/details/ase-2024/ase-2024-research/57/Root-Cause-Analysis-for-Microservice-System-based-on-Causal-Inference-How-Far-Are-We) [\[Code\]](https://github.com/phamquiluan/rcaeval/) ⭐ 281 | 🐛 3 | 🌐 Python | 📅 2026-11-23
@@ -75,7 +75,7 @@
 
 ## Others Paper
 
-* [2020 - Loghub: a large collection of system log datasets towards automated log analytics.](https://arxiv.org/abs/2008.06448) [\[Code\]](https://github.com/logpai/loghub) ⭐ 2,929 | 🐛 2 | 📅 2026-11-29
+* [2020 - Loghub: a large collection of system log datasets towards automated log analytics.](https://arxiv.org/abs/2008.06448) [\[Code\]](https://github.com/logpai/loghub) ⭐ 2,929 | 🐛 2 | 📅 2026-11-30
 * [ICSE'19 - Tools and Benchmarks for Automated Log Parsing.](https://ieeexplore.ieee.org/abstract/document/8804456) [\[Code\]](https://github.com/logpai/logparser) ⭐ 2,002 | 🐛 8 | 🌐 Python | 📅 2025-06-10
 * [WWW'25 - RCAEval: A Benchmark for Root Cause Analysis of Microservice Systems with Telemetry Data](https://arxiv.org/abs/2412.17015) [\[Code\]](https://github.com/phamquiluan/rcaeval/) ⭐ 281 | 🐛 3 | 🌐 Python | 📅 2026-11-23
 * [TNSM'2017 - Mining causality of network events in log data.](https://ieeexplore.ieee.org/abstract/document/8122062) [\[Code\]](https://github.com/cpflat/LogCausalAnalysis) ⭐ 28 | 🐛 1 | 🌐 Python | 📅 2019-07-01
@@ -132,7 +132,7 @@
 
 # Benchmark & Microservices Systems
 
-* [Online Boutique @ Google Cloud](https://github.com/GoogleCloudPlatform/microservices-demo) ⭐ 21,223 | 🐛 115 | 🌐 Go | 📅 2026-11-17
+* [Online Boutique @ Google Cloud](https://github.com/GoogleCloudPlatform/microservices-demo) ⭐ 21,225 | 🐛 116 | 🌐 Go | 📅 2026-11-17
 * [Sock Shop @ Weaveworks](https://github.com/microservices-demo/microservices-demo) ⚠️ Archived
 * [Robot Shop @ Instana](https://github.com/instana/robot-shop) ⚠️ Archived
 * [Train Ticket @ Fudan University](https://github.com/FudanSELab/train-ticket) ⭐ 931 | 🐛 74 | 🌐 Java | 📅 2025-11-21 (40+ microservices) [How to deloy](docs/how-to-deploy-train-ticket.md)
@@ -145,8 +145,8 @@
 
 # Dataset
 
-* <https://github.com/logpai/loghub> ⭐ 2,929 | 🐛 2 | 📅 2026-11-29
-* <https://github.com/alibaba/clusterdata> ⭐ 2,281 | 🐛 130 | 🌐 Jupyter Notebook | 📅 2026-10-13
+* <https://github.com/logpai/loghub> ⭐ 2,929 | 🐛 2 | 📅 2026-11-30
+* <https://github.com/alibaba/clusterdata> ⭐ 2,282 | 🐛 130 | 🌐 Jupyter Notebook | 📅 2026-10-13
 * <https://github.com/Azure/AzurePublicDataset> ⭐ 1,237 | 🐛 19 | 🌐 Jupyter Notebook | 📅 2026-11-24
 * <https://github.com/huawei-noah/trustworthyAI/tree/master/gcastle> ⭐ 1,153 | 🐛 25 | 🌐 Python | 📅 2026-09-21
 * <https://github.com/shaido987/alarm-rca> ⭐ 18 | 🐛 4 | 📅 2022-07-07
@@ -160,40 +160,40 @@
 
 ## Metrics
 
-* [cAdvisor (Container Advisor)](https://github.com/google/cadvisor) ⭐ 19,562 | 🐛 80 | 🌐 Go | 📅 2026-11-20: Analyzes resource usage and performance characteristics of running containers.
-* [Prometheus - Node Exporter](https://github.com/prometheus/node_exporter) ⭐ 13,982 | 🐛 342 | 🌐 Go | 📅 2026-11-19: Exporter for machine metrics.
-* [tsfresh](https://github.com/blue-yonder/tsfresh) ⭐ 9,495 | 🐛 74 | 🌐 Jupyter Notebook | 📅 2026-11-29: Automatic extraction of relevant features from time series.
-* [Prometheus - Blackbox prober exporter](https://github.com/prometheus/blackbox_exporter) ⭐ 5,971 | 🐛 125 | 🌐 Go | 📅 2026-11-27: Allows blackbox probing of endpoints over HTTP, HTTPS, DNS, TCP, ICMP and gRPC.
+* [cAdvisor (Container Advisor)](https://github.com/google/cadvisor) ⭐ 19,563 | 🐛 79 | 🌐 Go | 📅 2026-11-20: Analyzes resource usage and performance characteristics of running containers.
+* [Prometheus - Node Exporter](https://github.com/prometheus/node_exporter) ⭐ 13,990 | 🐛 341 | 🌐 Go | 📅 2026-11-30: Exporter for machine metrics.
+* [tsfresh](https://github.com/blue-yonder/tsfresh) ⭐ 9,495 | 🐛 73 | 🌐 Jupyter Notebook | 📅 2026-11-30: Automatic extraction of relevant features from time series.
+* [Prometheus - Blackbox prober exporter](https://github.com/prometheus/blackbox_exporter) ⭐ 5,972 | 🐛 122 | 🌐 Go | 📅 2026-11-30: Allows blackbox probing of endpoints over HTTP, HTTPS, DNS, TCP, ICMP and gRPC.
 * <https://prometheus.io/docs>
 
 ## Logs
 
-* ELK ([Elasticsearch](https://github.com/elastic/elasticsearch) ⭐ 78,822 | 🐛 6,717 | 🌐 Java | 📅 2026-11-29 + [Logstash](https://www.elastic.co/logstash/) + [Kibana](https://www.elastic.co/kibana/))
-* EFK ([Elasticsearch](https://github.com/elastic/elasticsearch) ⭐ 78,822 | 🐛 6,717 | 🌐 Java | 📅 2026-11-29 + [Fluentd](https://www.fluentd.org/) + [Kibana](https://www.elastic.co/kibana/))
-* <https://github.com/grafana/loki> ⭐ 29,291 | 🐛 1,078 | 🌐 Go | 📅 2026-11-29
+* ELK ([Elasticsearch](https://github.com/elastic/elasticsearch) ⭐ 78,872 | 🐛 6,721 | 🌐 Java | 📅 2026-11-30 + [Logstash](https://www.elastic.co/logstash/) + [Kibana](https://www.elastic.co/kibana/))
+* EFK ([Elasticsearch](https://github.com/elastic/elasticsearch) ⭐ 78,872 | 🐛 6,721 | 🌐 Java | 📅 2026-11-30 + [Fluentd](https://www.fluentd.org/) + [Kibana](https://www.elastic.co/kibana/))
+* <https://github.com/grafana/loki> ⭐ 29,304 | 🐛 1,052 | 🌐 Go | 📅 2026-11-30
 * <https://github.com/logpai/loglizer> ⭐ 1,432 | 🐛 32 | 🌐 Jupyter Notebook | 📅 2024-04-24
 
 ## Traces
 
-* <https://github.com/apache/skywalking> ⭐ 25,036 | 🐛 37 | 🌐 Java | 📅 2026-11-27
-* <https://github.com/jaegertracing/jaeger> ⭐ 23,461 | 🐛 598 | 🌐 Go | 📅 2026-11-28
-* <https://github.com/openzipkin/zipkin> ⭐ 17,481 | 🐛 176 | 🌐 Java | 📅 2026-11-18
+* <https://github.com/apache/skywalking> ⭐ 25,039 | 🐛 39 | 🌐 Java | 📅 2026-11-27
+* <https://github.com/jaegertracing/jaeger> ⭐ 23,470 | 🐛 590 | 🌐 Go | 📅 2026-11-30
+* <https://github.com/openzipkin/zipkin> ⭐ 17,482 | 🐛 176 | 🌐 Java | 📅 2026-11-18
 * [OpenTelemetry](https://opentelemetry.io/docs/concepts/signals/): supports metrics, logs, and traces.
 
 ## Load generators
 
-* [Locust](https://github.com/locustio/locust) ⭐ 28,315 | 🐛 19 | 🌐 Python | 📅 2026-11-27: a load testing tool for web applications. It is used to simulate a large number of users accessing a web application simultaneously, in order to test its performance and scalability.
-* [Vegeta](https://github.com/tsenart/vegeta) ⭐ 25,260 | 🐛 126 | 🌐 Go | 📅 2026-11-18: HTTP load testing tool and library. It's over 9000!
-* [Jmeter](https://github.com/apache/jmeter) ⭐ 9,617 | 🐛 988 | 🌐 Java | 📅 2026-11-29: a testing tool used to test the performance of web applications, databases, and APIs. It can simulate a heavy load on a server, group of servers, network, or object to test its strength or to analyze overall performance under different load types. It can also be used to test the performance of different protocols such as HTTP, FTP, TCP, JDBC, and JMS.
-* [wrk2](https://github.com/giltene/wrk2) ⭐ 4,643 | 🐛 106 | 🌐 C | 📅 2024-03-03: HTTP workload generator.
-* [Stress-ng](https://github.com/ColinIanKing/stress-ng) ⭐ 2,832 | 🐛 1 | 🌐 C | 📅 2026-11-28: a tool that can be used to stress test various aspects of a Linux system, such as the CPU, memory, I/O, and network.
+* [Locust](https://github.com/locustio/locust) ⭐ 28,319 | 🐛 23 | 🌐 Python | 📅 2026-11-27: a load testing tool for web applications. It is used to simulate a large number of users accessing a web application simultaneously, in order to test its performance and scalability.
+* [Vegeta](https://github.com/tsenart/vegeta) ⭐ 25,262 | 🐛 126 | 🌐 Go | 📅 2026-11-18: HTTP load testing tool and library. It's over 9000!
+* [Jmeter](https://github.com/apache/jmeter) ⭐ 9,616 | 🐛 991 | 🌐 Java | 📅 2026-11-30: a testing tool used to test the performance of web applications, databases, and APIs. It can simulate a heavy load on a server, group of servers, network, or object to test its strength or to analyze overall performance under different load types. It can also be used to test the performance of different protocols such as HTTP, FTP, TCP, JDBC, and JMS.
+* [wrk2](https://github.com/giltene/wrk2) ⭐ 4,644 | 🐛 106 | 🌐 C | 📅 2024-03-03: HTTP workload generator.
+* [Stress-ng](https://github.com/ColinIanKing/stress-ng) ⭐ 2,833 | 🐛 1 | 🌐 C | 📅 2026-11-30: a tool that can be used to stress test various aspects of a Linux system, such as the CPU, memory, I/O, and network.
 
 ## Chaos Engineering / Fault Injection
 
-* <https://github.com/Netflix/chaosmonkey> ⭐ 17,277 | 🐛 34 | 🌐 Go | 📅 2025-01-06
-* [Chaos Mesh](https://github.com/chaos-mesh/chaos-mesh) ⭐ 8,002 | 🐛 401 | 🌐 Go | 📅 2026-11-28: an open-source chaos engineering platform for Kubernetes. It provides a set of APIs and CLI tools that allow users to define and orchestrate chaos experiments, such as network latency injection, pod failure, etc.
-* [ChaosBlade](https://github.com/chaosblade-io/chaosblade) ⭐ 6,483 | 🐛 386 | 🌐 Python | 📅 2026-11-24: a performance testing and analysis tool for microservices. It allows users to simulate various types of failures and network conditions, such as network delays and packet loss, to test the resilience and stability of microservices in a controlled environment.
-* [Chaos Toolkit](https://github.com/chaostoolkit/chaostoolkit) ⭐ 2,034 | 🐛 3 | 🌐 Python | 📅 2026-10-05: a CLI tool which helps to run Chaos Engineering experiments.
+* <https://github.com/Netflix/chaosmonkey> ⭐ 17,281 | 🐛 34 | 🌐 Go | 📅 2025-01-06
+* [Chaos Mesh](https://github.com/chaos-mesh/chaos-mesh) ⭐ 8,004 | 🐛 401 | 🌐 Go | 📅 2026-11-28: an open-source chaos engineering platform for Kubernetes. It provides a set of APIs and CLI tools that allow users to define and orchestrate chaos experiments, such as network latency injection, pod failure, etc.
+* [ChaosBlade](https://github.com/chaosblade-io/chaosblade) ⭐ 6,482 | 🐛 387 | 🌐 Python | 📅 2026-11-24: a performance testing and analysis tool for microservices. It allows users to simulate various types of failures and network conditions, such as network delays and packet loss, to test the resilience and stability of microservices in a controlled environment.
+* [Chaos Toolkit](https://github.com/chaostoolkit/chaostoolkit) ⭐ 2,035 | 🐛 3 | 🌐 Python | 📅 2026-10-05: a CLI tool which helps to run Chaos Engineering experiments.
 * [TC (Traffic Control)](https://man7.org/linux/man-pages/man8/tc.8.html): Delay and drop packets.
 * [tc-netem (Network Emulator)](https://man7.org/linux/man-pages/man8/tc-netem.8.html): an enhancement of the Linux traffic control facilities that allow one to add delay, packet loss, duplication and more other characteristics to packets outgoing from a selected network interface. NetEm is built using the existing Quality Of Service (QOS) and Differentiated Services (diffserv) facilities in the Linux kernel.
 * [Strace](https://strace.io/): a diagnostic, debugging and instructional userspace utility for Linux. It is used to monitor and tamper with interactions between processes and the Linux kernel, which include system calls, signal deliveries, and changes of process state.
@@ -231,19 +231,19 @@
 
 # Others
 
-* <https://github.com/donnemartin/system-design-primer> ⭐ 379,720 | 🐛 647 | 🌐 Python | 📅 2026-09-15
-* <https://github.com/awesome-foss/awesome-sysadmin> ⭐ 35,862 | 🐛 0 | 📅 2026-10-22
-* <https://github.com/dastergon/awesome-sre> ⭐ 13,802 | 🐛 125 | 📅 2025-08-28
+* <https://github.com/donnemartin/system-design-primer> ⭐ 379,871 | 🐛 647 | 🌐 Python | 📅 2026-09-15
+* <https://github.com/awesome-foss/awesome-sysadmin> ⭐ 35,863 | 🐛 0 | 📅 2026-10-22
+* <https://github.com/dastergon/awesome-sre> ⭐ 13,800 | 🐛 125 | 📅 2025-08-28
 * <https://github.com/upgundecha/howtheysre> ⭐ 9,851 | 🐛 13 | 🌐 JavaScript | 📅 2026-09-30
 * <https://github.com/yzhao062/anomaly-detection-resources> ⭐ 9,462 | 🐛 14 | 🌐 Python | 📅 2026-03-02
-* <https://github.com/dastergon/awesome-chaos-engineering> ⭐ 6,706 | 🐛 76 | 📅 2023-12-28
+* <https://github.com/dastergon/awesome-chaos-engineering> ⭐ 6,707 | 🐛 77 | 📅 2023-12-28
 * <https://github.com/rguo12/awesome-causality-algorithms> ⭐ 3,306 | 🐛 2 | 📅 2026-11-16
 * <https://github.com/hoya012/awesome-anomaly-detection> ⭐ 2,926 | 🐛 10 | 📅 2022-09-20
 * <https://github.com/chenryn/aiops-handbook> ⭐ 1,574 | 🐛 0 | 📅 2026-03-17
 * <https://github.com/logpai/awesome-log-analysis> ⭐ 809 | 🐛 3 | 📅 2023-12-31
-* <https://github.com/adriannovegil/awesome-observability> ⭐ 755 | 🐛 15 | 🌐 Makefile | 📅 2026-11-28
+* <https://github.com/adriannovegil/awesome-observability> ⭐ 754 | 🐛 17 | 🌐 Makefile | 📅 2026-11-28
 * <https://www.amazon.science/blog/a-gentle-introduction-to-automated-reasoning>
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
